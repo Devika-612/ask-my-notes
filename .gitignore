@@ -1,9 +1,19 @@
+# Python virtual environments
 venv/
-node_modules/
-.env
-notes_db/
-venv/
+.venv/
+crew/.venv/
+
+# Python cache files
 __pycache__/
 *.pyc
-.env
+
+# Node dependencies
 node_modules/
+
+# Environment variables
+.env
+
+# Local database
+notes_db/
+
+/backend/venv312/
